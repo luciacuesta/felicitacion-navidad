@@ -1,0 +1,13 @@
+---
+const { year, title, message } = Astro.props;
+---
+<section class="hero wrap" id="inicio">
+  <div class="hero-text">
+    <p class="eyebrow"><span aria-hidden="true">✧</span> Navidad {year}</p>
+    <h1>{title} <em>brilla.</em></h1>
+    <p class="intro">{message}</p>
+    <a class="primary" href="#dedicatoria">Escribe tu felicitación <span aria-hidden="true">↘</span></a>
+    <p class="tiny-note">Un pequeño gesto, un gran recuerdo.</p>
+  </div>
+  <slot />
+</section>

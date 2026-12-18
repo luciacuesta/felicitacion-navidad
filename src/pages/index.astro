@@ -1,0 +1,27 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Cabecera from '../components/Cabecera.astro';
+import Tarjeta from '../components/Tarjeta.astro';
+import Deseos from '../components/Deseos.astro';
+import Pie from '../components/Pie.astro';
+import Arbol from '../components/Arbol.jsx';
+import Dedicatoria from '../components/Dedicatoria.jsx';
+
+const year = 2026;
+const wishes = [
+  { icon: '♡', title: 'Amor', description: 'Que cada abrazo sea un refugio y cada encuentro una alegría.' },
+  { icon: '✧', title: 'Esperanza', description: 'Que los nuevos comienzos estén llenos de ilusión y sueños por cumplir.' },
+  { icon: '☼', title: 'Paz', description: 'Que encuentres calma, salud y tiempo para las personas que importan.' },
+];
+---
+<Layout>
+  <Cabecera />
+  <main>
+    <Tarjeta year={year} title="Una Navidad que" message="Que estas fiestas estén llenas de luz, de momentos compartidos y de pequeños milagros. Enciende la magia y celebra lo que de verdad importa.">
+      <Arbol client:load initialLights={true} />
+    </Tarjeta>
+    <Deseos wishes={wishes} />
+    <Dedicatoria client:load defaultMessage="Que la magia de estas fiestas ilumine tu hogar y que el nuevo año llegue lleno de salud, amor y alegría." />
+  </main>
+  <Pie year={year} />
+</Layout>

@@ -1,0 +1,18 @@
+---
+const { wishes } = Astro.props;
+---
+<section class="wishes wrap" id="deseos">
+  <div class="section-heading">
+    <h2>Deseos para el nuevo año</h2>
+    <p>Que lo más importante nunca nos falte.</p>
+  </div>
+  <div class="wish-grid">
+    {wishes.map(({ icon, title, description }) => (
+      <article class="wish">
+        <span class="wish-icon" aria-hidden="true">{icon}</span>
+        <h3>{title}</h3>
+        <p>{description}</p>
+      </article>
+    ))}
+  </div>
+</section>

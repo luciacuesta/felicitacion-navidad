@@ -1,0 +1,15 @@
+---
+import '../styles/global.css';
+const { title = 'Una Navidad que brilla' } = Astro.props;
+---
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Una felicitación navideña interactiva hecha con Astro y React." />
+    <meta name="theme-color" content="#102d29" />
+    <title>{title}</title>
+  </head>
+  <body><slot /></body>
+</html>
